@@ -1,4 +1,0 @@
-DB_USER="prod_admin"
-DB_PASSWORD="SuperStrongPass!gn49"
-DB_URI="postgres://prod_admin:SuperStrongPass@prod-db.internal:5432/app"
-JWT_SECRET="YWhtNxH5eOftxi1n9VCBd39JnDYNMS3tYzFLIKEnlPGh9AL1Jl4fnvnLOiiVj5no"
